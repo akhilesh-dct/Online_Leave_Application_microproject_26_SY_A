@@ -1,0 +1,17 @@
+# Database configuration
+config/db.php
+
+# User uploads
+uploads/*
+!uploads/.htaccess
+!uploads/index.php
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE-specific folders
+.vscode/
+.idea/
+*.swp
+*.log
